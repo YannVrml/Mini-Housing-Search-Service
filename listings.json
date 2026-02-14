@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "city": "LongBeach",
+    "address": "123 Ocean Blvd",
+    "price": 2200,
+    "bedrooms": 2
+  },
+  {
+    "id": 2,
+    "city": "LongBeach",
+    "address": "45 Pine Ave",
+    "price": 2400,
+    "bedrooms": 3
+  },
+  {
+    "id": 3,
+    "city": "LongBeach",
+    "address": "9 Broadway",
+    "price": 1800,
+    "bedrooms": 1
+  },
+  {
+    "id": 4,
+    "city": "LA",
+    "address": "800 Sunset Blvd",
+    "price": 3200,
+    "bedrooms": 2
+  },
+  {
+    "id": 5,
+    "city": "LA",
+    "address": "77 Hollywood Ave",
+    "price": 4100,
+    "bedrooms": 4
+  },
+  {
+    "id": 6,
+    "city": "LA",
+    "address": "5 Wilshire",
+    "price": 2900,
+    "bedrooms": 1
+  },
+  {
+    "id": 7,
+    "city": "Irvine",
+    "address": "101 University Dr",
+    "price": 2600,
+    "bedrooms": 2
+  },
+  {
+    "id": 8,
+    "city": "Irvine",
+    "address": "220 Spectrum Pkwy",
+    "price": 3100,
+    "bedrooms": 3
+  },
+  {
+    "id": 9,
+    "city": "Irvine",
+    "address": "18 Orchard Way",
+    "price": 2300,
+    "bedrooms": 1
+  },
+  {
+    "id": 10,
+    "city": "Anaheim",
+    "address": "1 Disney Ln",
+    "price": 2800,
+    "bedrooms": 2
+  },
+  {
+    "id": 11,
+    "city": "Anaheim",
+    "address": "55 Ball Rd",
+    "price": 2100,
+    "bedrooms": 1
+  },
+  {
+    "id": 12,
+    "city": "Anaheim",
+    "address": "902 Katella Ave",
+    "price": 3400,
+    "bedrooms": 3
+  },
+  {
+    "id": 13,
+    "city": "SantaAna",
+    "address": "400 Main St",
+    "price": 2000,
+    "bedrooms": 2
+  },
+  {
+    "id": 14,
+    "city": "SantaAna",
+    "address": "88 Civic Ctr",
+    "price": 2600,
+    "bedrooms": 3
+  },
+  {
+    "id": 15,
+    "city": "SantaAna",
+    "address": "12 Flower St",
+    "price": 1900,
+    "bedrooms": 1
+  },
+  {
+    "id": 16,
+    "city": "Pasadena",
+    "address": "300 Colorado Blvd",
+    "price": 2700,
+    "bedrooms": 2
+  },
+  {
+    "id": 17,
+    "city": "Pasadena",
+    "address": "9 Fair Oaks",
+    "price": 3600,
+    "bedrooms": 4
+  },
+  {
+    "id": 18,
+    "city": "Pasadena",
+    "address": "77 Lake Ave",
+    "price": 2500,
+    "bedrooms": 2
+  },
+  {
+    "id": 19,
+    "city": "LongBeach",
+    "address": "333 Shoreline Dr",
+    "price": 2600,
+    "bedrooms": 2
+  },
+  {
+    "id": 20,
+    "city": "Irvine",
+    "address": "650 Jamboree Rd",
+    "price": 2800,
+    "bedrooms": 2
+  }
+]
